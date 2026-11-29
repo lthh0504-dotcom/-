@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html class="dark" lang="ko"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0d1320;color:#dde2f5;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-secondary-fixed-variant": "#003ea8", "tertiary-fixed": "#d3e4fe", "surface-dim": "#0d1320", "on-primary-container": "#003751", "on-error": "#690005", "surface-bright": "#333948", "on-secondary-container": "#cdd7ff", "on-surface-variant": "#bec8d2", "on-tertiary": "#213145", "on-secondary": "#002a78", "inverse-primary": "#006591", "surface-tint": "#89ceff", "on-tertiary-fixed-variant": "#38485d", "primary": "#89ceff", "on-primary-fixed-variant": "#004c6e", "surface-container-lowest": "#080e1b", "outline": "#88929b", "surface-container-high": "#242a38", "on-tertiary-container": "#243449", "surface-variant": "#2f3543", "on-background": "#dde2f5", "surface": "#0d1320", "error-container": "#93000a", "inverse-surface": "#dde2f5", "primary-fixed": "#c9e6ff", "inverse-on-surface": "#2a303f", "on-secondary-fixed": "#00174b", "secondary-fixed-dim": "#b4c5ff", "secondary-fixed": "#dbe1ff", "surface-container-low": "#161b29", "primary-fixed-dim": "#89ceff", "on-surface": "#dde2f5", "tertiary-fixed-dim": "#b7c8e1", "on-tertiary-fixed": "#0b1c30", "primary-container": "#0ea5e9", "secondary": "#b4c5ff", "background": "#0d1320", "on-primary-fixed": "#001e2f", "tertiary": "#b7c8e1", "secondary-container": "#0053db", "outline-variant": "#3e4850", "on-error-container": "#ffdad6", "surface-container-highest": "#2f3543", "tertiary-container": "#8d9db5", "on-primary": "#00344d", "surface-container": "#1a1f2d", "error": "#ffb4ab" }, borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, spacing: { "gutter-desktop": "1.5rem", "space-xs": "0.25rem", "margin-desktop": "2rem", "margin": "1rem", "space-md": "1rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "gutter": "1rem" }, fontFamily: { "label-md": ["JetBrains Mono"], "headline-sm": ["Space Grotesk"], "label-lg": ["JetBrains Mono"], "headline-lg": ["Space Grotesk"], "body-sm": ["Hanken Grotesk"], "headline-lg-mobile": ["Space Grotesk"], "body-md": ["Hanken Grotesk"], "body-lg": ["Hanken Grotesk"], "label-sm": ["JetBrains Mono"], "headline-md": ["Space Grotesk"], "headline-xl-mobile": ["Space Grotesk"], "headline-xl": ["Space Grotesk"] }, fontSize: { "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.03em", "fontWeight": "500" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "headline-xl-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)] pt-safe"><div class="h-20 px-4 flex items-center justify-between"><div class="flex items-center gap-3 min-w-0"><img alt="DK-LOK Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDIxc_sI3x8OKJKLsY8DHW1RVosildtyr31jerPDT4UzXwg5i5QcPEY1b8EWMwtlLBnm_9yTioj2oACPjEZ80S9YDLj6jGpzlWMDpXXg8zUThMshuUXrIOXQX--Jj34wazfK65z_HPmQt4KGu2Fvo5Gy8Vb5Jo7B-lN98TwLpvkV294Ff2wKKlT8Hb9qftx0NL34B9u0YLfejnC1nyFtyRpalUn4WuPO71MqW_0cvU"><div class="flex flex-col min-w-0"><div class="flex items-center gap-2"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">Production Status</span><span class="px-1.5 py-0.5 rounded bg-surface-container text-tertiary font-label-sm text-label-sm tracking-wide hidden min-[360px]:inline-block truncate">A라인</span></div><div class="flex items-center gap-1.5"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span></span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">AI Edge: 정상 연결됨</span></div></div></div><div class="flex items-center gap-2 flex-shrink-0"><button aria-label="시스템 알림" class="relative w-11 h-11 flex items-center justify-center rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors" onclick="location.href='index.html'" style="cursor: pointer;"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2 right-2 flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-error"></span></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-[0_0_8px_rgba(137,206,255,0.3)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="px-4 py-1 bg-surface-container/60 flex items-center justify-between"><span class="font-label-sm text-label-sm text-outline flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-primary">precision_manufacturing</span> 제1공장 피팅가공 A라인</span><span class="font-label-sm text-label-sm text-primary-fixed-dim">DK-HYDRAULIC-V4</span></div></header><main class="flex flex-col relative w-full px-4 pt-20 pb-24 bg-surface"><div class="flex flex-col w-full gap-4">
+<!-- Operational Shift Banner -->
+<section class="bg-surface-container-low rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-surface-container-high text-primary">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+</span>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">김현우 책임</span>
+<span class="px-2 py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm">주간 A조</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">2025.05.20 (화) 08:00 - 17:00</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-outline">설비종합효율 (OEE)</span>
+<div class="flex items-baseline justify-end gap-1.5 mt-0.5">
+<span class="font-headline-md text-headline-md text-primary font-bold">88.4%</span>
+<span class="px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 font-label-sm text-label-sm">+3.4%</span>
+</div>
+</div>
+</div>
+<!-- Mini Metric Ribbon -->
+<div class="grid grid-cols-3 gap-2 pt-2 bg-surface-container-lowest/60 p-2.5 rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">라인 가동률</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">94.2%</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">성능 효율</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">91.8%</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">양품 지수</span>
+<span class="font-label-lg text-label-lg text-primary font-semibold">98.7%</span>
+</div>
+</div>
+</section>
+<!-- Live Production Progress Hero Card -->
+<section class="bg-surface-container rounded-xl p-4 shadow-md flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">precision_manufacturing</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">금일 목표 대비 진척률</span>
+</div>
+<span class="font-label-md text-label-md text-primary-fixed-dim bg-surface-container-high px-2 py-0.5 rounded">D-4.2H 남음</span>
+</div>
+<div class="flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">현재 달성 수량</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface font-bold tracking-tight">9,840</span>
+<span class="font-label-md text-label-md text-outline">/ 12,000 EA</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold">82.0%</span>
+</div>
+</div>
+<!-- Gauge Progress Bar -->
+<div class="w-full h-3 rounded-full bg-surface-container-lowest overflow-hidden flex p-0.5">
+<div class="h-full rounded-full bg-gradient-to-r from-primary-container via-primary to-surface-tint transition-all duration-500 shadow-[0_0_8px_rgba(14,165,233,0.5)]" style="width: 82%;"></div>
+</div>
+<!-- Sub KPIs: Pass / Defect / Ambiguous -->
+<div class="grid grid-cols-3 gap-2 pt-1">
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-emerald-400 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> 정상 양품
+        </span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">9,712 <span class="font-label-sm text-label-sm text-outline">EA</span></span>
+<span class="font-label-sm text-label-sm text-emerald-400/80 mt-0.5">98.7%</span>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-error flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> 판정 불량
+        </span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">128 <span class="font-label-sm text-label-sm text-outline">EA</span></span>
+<span class="font-label-sm text-label-sm text-error/80 mt-0.5">1.30%</span>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-amber-400 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> AI 재검 대기
+        </span>
+<span class="font-headline-sm text-headline-sm text-amber-400 mt-1">14 <span class="font-label-sm text-label-sm text-outline">건</span></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">신뢰도 85%↓</span>
+</div>
+</div>
+</section>
+<!-- Precision Line Overview -->
+<section class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">view_timeline</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">제1공장 정밀가공 라인 상태</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">총 3개 라인</span>
+</div>
+<!-- Line A-01 Card -->
+<div class="bg-surface-container-low rounded-xl p-3.5 flex flex-col gap-2.5 shadow-sm">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">A-01 라인</span>
+<span class="px-2 py-0.25 rounded bg-emerald-500/15 text-emerald-400 font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> 정상가동
+            </span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">단조 피팅 3/8" (DK-LOK FT-380SS)</span>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-emerald-400 font-bold">99.2%</span>
+<span class="block font-label-sm text-label-sm text-outline">양품률</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-2 bg-surface-container-lowest/50 p-2 rounded-lg">
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-label-sm text-label-sm text-on-surface-variant">생산속도</span>
+<span class="font-label-md text-label-md">24.5 EA/분</span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-label-sm text-label-sm text-on-surface-variant">누적 양품</span>
+<span class="font-label-md text-label-md">4,810 EA</span>
+</div>
+</div>
+</div>
+<!-- Line A-02 Card (Warning) -->
+<div class="bg-surface-container-low rounded-xl p-3.5 flex flex-col gap-2.5 shadow-sm">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">A-02 라인</span>
+<span class="px-2 py-0.25 rounded bg-amber-500/15 text-amber-400 font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> 점검권고
+            </span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">니들 밸브 바디 (V66-NDL-SS)</span>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-amber-400 font-bold">97.9%</span>
+<span class="block font-label-sm text-label-sm text-outline">양품률 (저하)</span>
+</div>
+</div>
+<!-- Warning Callout Box -->
+<div class="bg-amber-950/30 rounded-lg p-2 flex items-center gap-2 text-amber-200">
+<span class="material-symbols-outlined text-[18px] text-amber-400 flex-shrink-0">warning</span>
+<span class="font-body-sm text-body-sm truncate">초소형 스크래치 결함 검출 빈도 상승 (툴 마모 의심)</span>
+</div>
+<div class="grid grid-cols-2 gap-2 bg-surface-container-lowest/50 p-2 rounded-lg">
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-label-sm text-label-sm text-on-surface-variant">생산속도</span>
+<span class="font-label-md text-label-md">19.2 EA/분</span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-label-sm text-label-sm text-on-surface-variant">누적 양품</span>
+<span class="font-label-md text-label-md">3,720 EA</span>
+</div>
+</div>
+</div>
+<!-- Line A-03 Card (Standby/Maintenance) -->
+<div class="bg-surface-container-low/70 rounded-xl p-3.5 flex flex-col gap-2.5 opacity-90">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-outline font-bold">A-03 라인</span>
+<span class="px-2 py-0.25 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> 정기점검
+            </span>
+</div>
+<span class="font-body-sm text-body-sm text-outline mt-0.5">고압 유니온 피팅 (HP-UNION-12)</span>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-outline font-bold">--</span>
+<span class="block font-label-sm text-label-sm text-outline">비가동 (09:30~)</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest/40 p-2 rounded-lg flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">build</span>
+          CNC 스핀들 베어링 교체 진행 중
+        </span>
+<span class="font-label-sm text-label-sm text-primary">재가동 16:00 예정</span>
+</div>
+</div>
+</section>
+<!-- Real-Time AI Defect Feed Card with Visual Telemetry -->
+<section class="bg-surface-container rounded-xl p-4 shadow-md flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-error"></span>
+</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">실시간 AI 결함 감지 피드</h2>
+</div>
+<span class="font-label-sm text-label-sm text-primary">자동 갱신중 (1s)</span>
+</div>
+<!-- Feed Items -->
+<div class="flex flex-col gap-2.5">
+<!-- Defect Item 1 -->
+<div class="bg-surface-container-low rounded-lg p-3 flex gap-3 items-start">
+<div class="w-16 h-16 rounded-md bg-surface-container-lowest overflow-hidden flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="High-resolution industrial machine vision macro photograph of stainless steel precision pipe fitting with highlighted red bounding box showing threaded pitch defect on dark industrial manufacturing background, technical UI overlay" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJAyIb57P0vsp1Cf8_qvsSomBO3DBPqd_pkvEaYLZJmcRqxNu3j6-pLAXWxydPiMXqQRLEYLjb1R55wFVBjAulnnILXN0ATe87LKXymeU623QTZBu8F3rRoohqR3-NqlpK2xJ5xyZzLuce64DCVil9601t3mrDkxscZ4tPez3d2P_vMcHcMaLqNEeVD4uUbbEaLIavhxSG9Ggm5hncq_wfYOxFvkRsmeYaX_jmMzQ">
+<span class="absolute bottom-0.5 left-0.5 bg-error/90 text-on-error px-1 py-0.2 rounded font-label-sm text-[9px] font-bold">DEFECT</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-error font-bold flex items-center gap-1">
+              [A-02 라인] 나사산 피치 편차
+            </span>
+<span class="font-label-sm text-label-sm text-outline">14:28:12</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mt-0.5 truncate">규격 오차 +0.14mm (허용공차 초과)</p>
+<div class="flex items-center justify-between mt-1.5">
+<span class="font-label-sm text-label-sm text-primary bg-primary/10 px-1.5 py-0.5 rounded">신뢰도 91.2%</span>
+<button class="px-2 py-1 rounded bg-surface-container-high text-on-surface hover:bg-surface-bright font-label-sm text-label-sm transition-colors">상세보기</button>
+</div>
+</div>
+</div>
+<!-- Defect Item 2 -->
+<div class="bg-surface-container-low rounded-lg p-3 flex gap-3 items-start">
+<div class="w-16 h-16 rounded-md bg-surface-container-lowest overflow-hidden flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="Close up macro inspection of steel valve body seat surface showing micro hairline scratch with yellow diagnostic overlay and edge bounding lines in industrial dark laboratory lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC69uIMg2SsLwlsa7ex3eU_wamvI1YuPOL5JxEtESC7l1mgrrEAnNqCeOrVTC5pMl8L5olDMh3MhNmB_KxpBLSKdhdXqb4Gn0mcwZ4DRRPfv2O-tCRTnv9BdXyx1BPRJLhZ_P9T7IQOoxPH1m4tVq0Z54WFn9NHbMD7k6Z9jhL4MzsRa3uekR5x2-VjbF6QVXbaghZwft2z9olmMYp35rs4wNVt4h6S_XZgddNsdXs">
+<span class="absolute bottom-0.5 left-0.5 bg-amber-500/90 text-surface-container-lowest px-1 py-0.2 rounded font-label-sm text-[9px] font-bold">VERIFY</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-amber-400 font-bold flex items-center gap-1">
+              [A-01 라인] 씰링 페이스 미세 스크래치
+            </span>
+<span class="font-label-sm text-label-sm text-outline">14:15:05</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mt-0.5 truncate">표면 조도 이상 감지 (길이 1.2mm)</p>
+<div class="flex items-center justify-between mt-1.5">
+<span class="font-label-sm text-label-sm text-amber-300 bg-amber-400/10 px-1.5 py-0.5 rounded">신뢰도 84.5% (수동확인)</span>
+<button class="px-2 py-1 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold transition-colors">검증승인</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Live Inspection Camera Trigger (Primary Action Button) -->
+<a class="w-full h-12 rounded-xl bg-primary hover:bg-surface-tint active:scale-[0.99] text-on-primary font-headline-sm text-headline-sm flex items-center justify-center gap-2 shadow-[0_0_16px_rgba(137,206,255,0.35)] transition-all mt-1" data-path="ai-inspection" href="ai-inspection.html">
+<span class="material-symbols-outlined text-[22px]">videocam</span>
+<span>실시간 AI 비전 스트림 열기</span>
+</a>
+</section>
+<!-- Quick Action Grid -->
+<section class="flex flex-col gap-2 pt-1 pb-4">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">현장 신속 조치</h3>
+<span class="font-label-sm text-label-sm text-outline">즉각 대응 매뉴얼</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<!-- Stop Action -->
+<button class="min-h-[56px] p-2.5 rounded-xl bg-error/15 active:bg-error/30 text-error flex flex-col items-center justify-center gap-1.5 text-center transition-all group" type="button">
+<span class="material-symbols-outlined text-[24px] text-error group-hover:scale-110 transition-transform">emergency_home</span>
+<span class="font-label-sm text-label-sm font-bold text-error leading-tight">긴급 공정<br>정지 보고</span>
+</button>
+<!-- Quarantine Action -->
+<button class="min-h-[56px] p-2.5 rounded-xl bg-surface-container-high active:bg-surface-bright text-on-surface flex flex-col items-center justify-center gap-1.5 text-center transition-all group" type="button">
+<span class="material-symbols-outlined text-[24px] text-amber-400 group-hover:scale-110 transition-transform">lock_person</span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface leading-tight">불량 로트<br>격리 실행</span>
+</button>
+<!-- Report Action -->
+<button class="min-h-[56px] p-2.5 rounded-xl bg-surface-container-high active:bg-surface-bright text-on-surface flex flex-col items-center justify-center gap-1.5 text-center transition-all group" type="button">
+<span class="material-symbols-outlined text-[24px] text-primary group-hover:scale-110 transition-transform">download_for_offline</span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface leading-tight">품질 리포트<br>내보내기</span>
+</button>
+</div>
+</section>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.5)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-2"><a aria-current="page" class="flex flex-col items-center justify-center gap-1 w-16 h-16 transition-colors text-primary font-bold" data-path="production-status" href="index.html"><span class="material-symbols-outlined text-[24px]">dashboard</span><span class="font-label-sm text-label-sm">생산현황</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-primary-container relative group" data-path="ai-inspection" href="ai-inspection.html"><div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center shadow-[0_0_12px_rgba(14,165,233,0.4)] group-active:scale-95 transition-all"><span class="material-symbols-outlined text-on-primary-container text-[26px]">photo_camera</span></div><span class="font-label-sm text-label-sm text-primary font-semibold -mt-0.5">AI 검사</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="defect-analysis" href="work-orders.html"><span class="material-symbols-outlined text-[24px]">analytics</span><span class="font-label-sm text-label-sm">불량분석</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="work-orders" href="work-orders.html"><span class="material-symbols-outlined text-[24px]">assignment</span><span class="font-label-sm text-label-sm">작업지시</span></a></div></nav></body></html>
